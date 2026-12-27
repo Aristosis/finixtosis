@@ -1,3 +1,321 @@
+<div class="option" id="option-programs.limine.settings">
+  <h3 class="option-name">
+    <a href="#option-programs.limine.settings" class="option-anchor">programs.limine.settings</a>
+    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
+    <span class="copy-feedback">Link copied!</span>
+  </h3>
+  <div class="option-description"><html><head></head><body><p><code>limine</code> configuration. See <a href="https://github.com/Limine-Bootloader/Limine/blob/v12.x/CONFIG.md">upstream documentation</a>
+for additional details.</p>
+</body></html></div>
+  <dl class="option-details">
+    <dt>Type</dt><dd class="option-value"><code>open submodule of attribute set of (atom (null, bool, int, float or string))</code></dd>
+    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(132,139,152);">{</span>&nbsp;<span style="color:rgb(132,139,152);">}</span></code></pre></body></html>
+</body></html></dd>
+  </dl>
+  <dl class="option-details option-sources">
+    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/limine" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/limine&gt;</a></code></dd>
+  </dl>
+</div>
+<div class="option" id="option-programs.limine.settings.editor_enabled">
+  <h3 class="option-name">
+    <a href="#option-programs.limine.settings.editor_enabled" class="option-anchor">programs.limine.settings.editor_enabled</a>
+    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
+    <span class="copy-feedback">Link copied!</span>
+  </h3>
+  <div class="option-description"><html><head></head><body><p>If set to <code>false</code>, the editor will not be accessible.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>It is recommended to set this to <code>false</code>, as it allows gaining <code>root</code>
+access by passing <code>init=/bin/sh</code> as a kernel parameter.</p>
+</div>
+</body></html></div>
+  <dl class="option-details">
+    <dt>Type</dt><dd class="option-value"><code>boolean</code></dd>
+    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(209,154,102);">false</span></code></pre></body></html>
+</body></html></dd>
+  </dl>
+  <dl class="option-details option-sources">
+    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/limine" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/limine&gt;</a></code></dd>
+  </dl>
+</div>
+<div class="option" id="option-programs.limine.settings.hash_mismatch_panic">
+  <h3 class="option-name">
+    <a href="#option-programs.limine.settings.hash_mismatch_panic" class="option-anchor">programs.limine.settings.hash_mismatch_panic</a>
+    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
+    <span class="copy-feedback">Link copied!</span>
+  </h3>
+  <div class="option-description"><html><head></head><body><p>If set to <code>false</code>, do not panic if there is a hash mismatch for a file, but print a warning instead.</p>
+</body></html></div>
+  <dl class="option-details">
+    <dt>Type</dt><dd class="option-value"><code>boolean</code></dd>
+    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(209,154,102);">false</span></code></pre></body></html>
+</body></html></dd>
+  </dl>
+  <dl class="option-details option-sources">
+    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/limine" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/limine&gt;</a></code></dd>
+  </dl>
+</div>
+<div class="option" id="option-programs.limine.settings.timeout">
+  <h3 class="option-name">
+    <a href="#option-programs.limine.settings.timeout" class="option-anchor">programs.limine.settings.timeout</a>
+    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
+    <span class="copy-feedback">Link copied!</span>
+  </h3>
+  <div class="option-description"><html><head></head><body><p>Specifies the timeout in seconds before the first <em>entry</em> is automatically booted. If set
+to <code>"no"</code>, disable automatic boot. If set to <code>0</code>, boots default entry instantly.</p>
+</body></html></div>
+  <dl class="option-details">
+    <dt>Type</dt><dd class="option-value"><code>signed integer or value "no" (singular enum)</code></dd>
+    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(209,154,102);">5</span></code></pre></body></html>
+</body></html></dd>
+  </dl>
+  <dl class="option-details option-sources">
+    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/limine" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/limine&gt;</a></code></dd>
+  </dl>
+</div>
+<div class="option" id="option-programs.limine.settings.wallpaper">
+  <h3 class="option-name">
+    <a href="#option-programs.limine.settings.wallpaper" class="option-anchor">programs.limine.settings.wallpaper</a>
+    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
+    <span class="copy-feedback">Link copied!</span>
+  </h3>
+  <div class="option-description"><html><head></head><body><p>A list of wallpapers.
+If more than one is specified, a random one will be selected at boot.</p>
+</body></html></div>
+  <dl class="option-details">
+    <dt>Type</dt><dd class="option-value"><code>list of absolute path</code></dd>
+    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(132,139,152);">[</span>&nbsp;<span style="color:rgb(132,139,152);">]</span></code></pre></body></html>
+</body></html></dd>
+    <dt>Example</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(132,139,152);">[</span>&nbsp;<span style="color:rgb(171,178,191);">pkgs</span><span style="color:rgb(132,139,152);">.</span><span style="color:rgb(86,182,194);">nixos-artwork</span><span style="color:rgb(132,139,152);">.</span><span style="color:rgb(86,182,194);">wallpapers</span><span style="color:rgb(132,139,152);">.</span><span style="color:rgb(86,182,194);">simple-dark-gray-bootloader</span><span style="color:rgb(132,139,152);">.</span><span style="color:rgb(86,182,194);">gnomeFilePath</span>&nbsp;<span style="color:rgb(132,139,152);">]</span></code></pre></body></html>
+</body></html></dd>
+  </dl>
+  <dl class="option-details option-sources">
+    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/limine" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/limine&gt;</a></code></dd>
+  </dl>
+</div>
+<div class="option" id="option-programs.limine.settings.wallpaper_style">
+  <h3 class="option-name">
+    <a href="#option-programs.limine.settings.wallpaper_style" class="option-anchor">programs.limine.settings.wallpaper_style</a>
+    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
+    <span class="copy-feedback">Link copied!</span>
+  </h3>
+  <div class="option-description"><html><head></head><body><p>The style which will be used to display the wallpaper image.</p>
+</body></html></div>
+  <dl class="option-details">
+    <dt>Type</dt><dd class="option-value"><code>one of "centered", "stretched", "tiled"</code></dd>
+    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(152,195,121);">"</span><span style="color:rgb(152,195,121);">stretched</span><span style="color:rgb(152,195,121);">"</span></code></pre></body></html>
+</body></html></dd>
+  </dl>
+  <dl class="option-details option-sources">
+    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/limine" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/limine&gt;</a></code></dd>
+  </dl>
+</div>
+<div class="option" id="option-programs.limine.validateChecksums">
+  <h3 class="option-name">
+    <a href="#option-programs.limine.validateChecksums" class="option-anchor">programs.limine.validateChecksums</a>
+    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
+    <span class="copy-feedback">Link copied!</span>
+  </h3>
+  <div class="option-description"><html><head></head><body><p>Whether to validate file checksums before booting.</p>
+</body></html></div>
+  <dl class="option-details">
+    <dt>Type</dt><dd class="option-value"><code>boolean</code></dd>
+    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(209,154,102);">true</span></code></pre></body></html>
+</body></html></dd>
+    <dt>Example</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(209,154,102);">true</span></code></pre></body></html>
+</body></html></dd>
+  </dl>
+  <dl class="option-details option-sources">
+    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/limine" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/limine&gt;</a></code></dd>
+  </dl>
+</div>
+<div class="option" id="option-programs.lxqt.enable">
+  <h3 class="option-name">
+    <a href="#option-programs.lxqt.enable" class="option-anchor">programs.lxqt.enable</a>
+    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
+    <span class="copy-feedback">Link copied!</span>
+  </h3>
+  <div class="option-description"><html><head></head><body><p>Whether to enable <a href="https://lxqt-project.org/">LXQt</a>.</p>
+</body></html></div>
+  <dl class="option-details">
+    <dt>Type</dt><dd class="option-value"><code>boolean</code></dd>
+    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(209,154,102);">false</span></code></pre></body></html>
+</body></html></dd>
+  </dl>
+  <dl class="option-details option-sources">
+    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/lxqt" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/lxqt&gt;</a></code></dd>
+  </dl>
+</div>
+<div class="option" id="option-programs.lxqt.excludePackages">
+  <h3 class="option-name">
+    <a href="#option-programs.lxqt.excludePackages" class="option-anchor">programs.lxqt.excludePackages</a>
+    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
+    <span class="copy-feedback">Link copied!</span>
+  </h3>
+  <div class="option-description"><html><head></head><body><p>Which LXQt packages to exclude from the default environment.</p>
+</body></html></div>
+  <dl class="option-details">
+    <dt>Type</dt><dd class="option-value"><code>list of package</code></dd>
+    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(132,139,152);">[</span>&nbsp;<span style="color:rgb(132,139,152);">]</span></code></pre></body></html>
+</body></html></dd>
+  </dl>
+  <dl class="option-details option-sources">
+    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/lxqt" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/lxqt&gt;</a></code></dd>
+  </dl>
+</div>
+<div class="option" id="option-programs.lxqt.extraPackages">
+  <h3 class="option-name">
+    <a href="#option-programs.lxqt.extraPackages" class="option-anchor">programs.lxqt.extraPackages</a>
+    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
+    <span class="copy-feedback">Link copied!</span>
+  </h3>
+  <div class="option-description"><html><head></head><body><p>Extra packages to be installed system wide.</p>
+</body></html></div>
+  <dl class="option-details">
+    <dt>Type</dt><dd class="option-value"><code>list of package</code></dd>
+    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(132,139,152);">[</span>&nbsp;<span style="color:rgb(132,139,152);">]</span></code></pre></body></html>
+</body></html></dd>
+  </dl>
+  <dl class="option-details option-sources">
+    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/lxqt" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/lxqt&gt;</a></code></dd>
+  </dl>
+</div>
+<div class="option" id="option-programs.lxqt.iconTheme">
+  <h3 class="option-name">
+    <a href="#option-programs.lxqt.iconTheme" class="option-anchor">programs.lxqt.iconTheme</a>
+    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
+    <span class="copy-feedback">Link copied!</span>
+  </h3>
+  <div class="option-description"><html><head></head><body><p>The package that provides a default icon theme.</p>
+</body></html></div>
+  <dl class="option-details">
+    <dt>Type</dt><dd class="option-value"><code>package</code></dd>
+    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(171,178,191);">pkgs</span><span style="color:rgb(132,139,152);">.</span><span style="color:rgb(86,182,194);">kdePackages</span><span style="color:rgb(132,139,152);">.</span><span style="color:rgb(86,182,194);">breeze-icons</span></code></pre></body></html>
+</body></html></dd>
+  </dl>
+  <dl class="option-details option-sources">
+    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/lxqt" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/lxqt&gt;</a></code></dd>
+  </dl>
+</div>
+<div class="option" id="option-programs.lxqt.wayland.enable">
+  <h3 class="option-name">
+    <a href="#option-programs.lxqt.wayland.enable" class="option-anchor">programs.lxqt.wayland.enable</a>
+    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
+    <span class="copy-feedback">Link copied!</span>
+  </h3>
+  <div class="option-description"><html><head></head><body><p>Whether to enable the LXQt desktop environment's Wayland session.</p>
+</body></html></div>
+  <dl class="option-details">
+    <dt>Type</dt><dd class="option-value"><code>boolean</code></dd>
+    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(209,154,102);">true</span></code></pre></body></html>
+</body></html></dd>
+  </dl>
+  <dl class="option-details option-sources">
+    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/lxqt" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/lxqt&gt;</a></code></dd>
+  </dl>
+</div>
+<div class="option" id="option-programs.lxqt.wayland.compositor">
+  <h3 class="option-name">
+    <a href="#option-programs.lxqt.wayland.compositor" class="option-anchor">programs.lxqt.wayland.compositor</a>
+    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
+    <span class="copy-feedback">Link copied!</span>
+  </h3>
+  <div class="option-description"><html><head></head><body><p>The default Wayland compositor package to use.</p>
+</body></html></div>
+  <dl class="option-details">
+    <dt>Type</dt><dd class="option-value"><code>package</code></dd>
+    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(171,178,191);">config</span><span style="color:rgb(132,139,152);">.</span><span style="color:rgb(86,182,194);">programs</span><span style="color:rgb(132,139,152);">.</span><span style="color:rgb(86,182,194);">labwc</span><span style="color:rgb(132,139,152);">.</span><span style="color:rgb(86,182,194);">package</span></code></pre></body></html>
+</body></html></dd>
+  </dl>
+  <dl class="option-details option-sources">
+    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/lxqt" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/lxqt&gt;</a></code></dd>
+  </dl>
+</div>
+<div class="option" id="option-programs.lxqt.xsession.enable">
+  <h3 class="option-name">
+    <a href="#option-programs.lxqt.xsession.enable" class="option-anchor">programs.lxqt.xsession.enable</a>
+    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
+    <span class="copy-feedback">Link copied!</span>
+  </h3>
+  <div class="option-description"><html><head></head><body><p>Whether to enable the LXQt desktop environment's X11 session.</p>
+</body></html></div>
+  <dl class="option-details">
+    <dt>Type</dt><dd class="option-value"><code>boolean</code></dd>
+    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(209,154,102);">false</span></code></pre></body></html>
+</body></html></dd>
+  </dl>
+  <dl class="option-details option-sources">
+    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/lxqt" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/lxqt&gt;</a></code></dd>
+  </dl>
+</div>
+<div class="option" id="option-programs.lxqt.xsession.windowManager">
+  <h3 class="option-name">
+    <a href="#option-programs.lxqt.xsession.windowManager" class="option-anchor">programs.lxqt.xsession.windowManager</a>
+    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
+    <span class="copy-feedback">Link copied!</span>
+  </h3>
+  <div class="option-description"><html><head></head><body><p>The default X11 window manager package to use.</p>
+</body></html></div>
+  <dl class="option-details">
+    <dt>Type</dt><dd class="option-value"><code>package</code></dd>
+    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(171,178,191);">pkgs</span><span style="color:rgb(132,139,152);">.</span><span style="color:rgb(86,182,194);">openbox</span></code></pre></body></html>
+</body></html></dd>
+  </dl>
+  <dl class="option-details option-sources">
+    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/lxqt" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/lxqt&gt;</a></code></dd>
+  </dl>
+</div>
+<div class="option" id="option-programs.mango.enable">
+  <h3 class="option-name">
+    <a href="#option-programs.mango.enable" class="option-anchor">programs.mango.enable</a>
+    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
+    <span class="copy-feedback">Link copied!</span>
+  </h3>
+  <div class="option-description"><html><head></head><body><p>Whether to enable <a href="https://mangowm.github.io">mango</a>.</p>
+</body></html></div>
+  <dl class="option-details">
+    <dt>Type</dt><dd class="option-value"><code>boolean</code></dd>
+    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(209,154,102);">false</span></code></pre></body></html>
+</body></html></dd>
+  </dl>
+  <dl class="option-details option-sources">
+    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/mango" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/mango&gt;</a></code></dd>
+  </dl>
+</div>
+<div class="option" id="option-programs.mango.package">
+  <h3 class="option-name">
+    <a href="#option-programs.mango.package" class="option-anchor">programs.mango.package</a>
+    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
+    <span class="copy-feedback">Link copied!</span>
+  </h3>
+  <div class="option-description"><html><head></head><body><p>The package to use for <code>mango</code>.</p>
+</body></html></div>
+  <dl class="option-details">
+    <dt>Type</dt><dd class="option-value"><code>package</code></dd>
+    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(171,178,191);">pkgs</span><span style="color:rgb(132,139,152);">.</span><span style="color:rgb(86,182,194);">mango</span></code></pre></body></html>
+</body></html></dd>
+  </dl>
+  <dl class="option-details option-sources">
+    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/mango" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/mango&gt;</a></code></dd>
+  </dl>
+</div>
+<div class="option" id="option-programs.micro.enable">
+  <h3 class="option-name">
+    <a href="#option-programs.micro.enable" class="option-anchor">programs.micro.enable</a>
+    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
+    <span class="copy-feedback">Link copied!</span>
+  </h3>
+  <div class="option-description"><html><head></head><body><p>Whether to enable <a href="https://micro-editor.github.io">micro</a>.</p>
+</body></html></div>
+  <dl class="option-details">
+    <dt>Type</dt><dd class="option-value"><code>boolean</code></dd>
+    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(209,154,102);">false</span></code></pre></body></html>
+</body></html></dd>
+  </dl>
+  <dl class="option-details option-sources">
+    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/micro" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/micro&gt;</a></code></dd>
+  </dl>
+</div>
 <div class="option" id="option-programs.micro.package">
   <h3 class="option-name">
     <a href="#option-programs.micro.package" class="option-anchor">programs.micro.package</a>
@@ -1380,13 +1698,13 @@ and the permissions will be set to TTYPERM.</p>
     <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/shadow" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/shadow&gt;</a></code></dd>
   </dl>
 </div>
-<div class="option" id="option-programs.sudo.enable">
+<div class="option" id="option-programs.snooze.enable">
   <h3 class="option-name">
-    <a href="#option-programs.sudo.enable" class="option-anchor">programs.sudo.enable</a>
+    <a href="#option-programs.snooze.enable" class="option-anchor">programs.snooze.enable</a>
     <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
     <span class="copy-feedback">Link copied!</span>
   </h3>
-  <div class="option-description"><html><head></head><body><p>Whether to enable <a href="https://www.sudo.ws/">sudo</a>.</p>
+  <div class="option-description"><html><head></head><body><p>Whether to enable <code>snooze</code>.</p>
 </body></html></div>
   <dl class="option-details">
     <dt>Type</dt><dd class="option-value"><code>boolean</code></dd>
@@ -1394,397 +1712,74 @@ and the permissions will be set to TTYPERM.</p>
 </body></html></dd>
   </dl>
   <dl class="option-details option-sources">
-    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/sudo" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/sudo&gt;</a></code></dd>
+    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/snooze" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/snooze&gt;</a></code></dd>
   </dl>
 </div>
-<div class="option" id="option-programs.sudo.package">
+<div class="option" id="option-programs.snooze.package">
   <h3 class="option-name">
-    <a href="#option-programs.sudo.package" class="option-anchor">programs.sudo.package</a>
+    <a href="#option-programs.snooze.package" class="option-anchor">programs.snooze.package</a>
     <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
     <span class="copy-feedback">Link copied!</span>
   </h3>
-  <div class="option-description"><html><head></head><body><p>The package to use for <code>sudo</code>.</p>
+  <div class="option-description"><html><head></head><body><p>The package to use for <code>snooze</code>.</p>
 </body></html></div>
   <dl class="option-details">
     <dt>Type</dt><dd class="option-value"><code>package</code></dd>
-    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(171,178,191);">pkgs</span><span style="color:rgb(132,139,152);">.</span><span style="color:rgb(86,182,194);">sudo</span></code></pre></body></html>
+    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(171,178,191);">pkgs</span><span style="color:rgb(132,139,152);">.</span><span style="color:rgb(86,182,194);">snooze</span></code></pre></body></html>
 </body></html></dd>
   </dl>
   <dl class="option-details option-sources">
-    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/sudo" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/sudo&gt;</a></code></dd>
+    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/snooze" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/snooze&gt;</a></code></dd>
   </dl>
 </div>
-<div class="option" id="option-programs.sway.enable">
+<div class="option" id="option-programs.snooze.tasks">
   <h3 class="option-name">
-    <a href="#option-programs.sway.enable" class="option-anchor">programs.sway.enable</a>
+    <a href="#option-programs.snooze.tasks" class="option-anchor">programs.snooze.tasks</a>
     <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
     <span class="copy-feedback">Link copied!</span>
   </h3>
-  <div class="option-description"><html><head></head><body><p>Whether to enable <a href="https://swaywm.org">sway</a>.</p>
+  <div class="option-description"><html><head></head><body><p>A set of tasks to run on a schedule. Each task is a <code>finit</code> service which runs <code>snooze</code>,
+waits for the next matching time, runs the task and is then restarted. All patterns must
+match for a task to run. See <a href="https://man.voidlinux.org/snooze.1" class="manpage-reference">snooze(1)</a> for additional details.</p>
 </body></html></div>
   <dl class="option-details">
-    <dt>Type</dt><dd class="option-value"><code>boolean</code></dd>
-    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(209,154,102);">false</span></code></pre></body></html>
-</body></html></dd>
-  </dl>
-  <dl class="option-details option-sources">
-    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/sway" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/sway&gt;</a></code></dd>
-  </dl>
-</div>
-<div class="option" id="option-programs.sway.package">
-  <h3 class="option-name">
-    <a href="#option-programs.sway.package" class="option-anchor">programs.sway.package</a>
-    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
-    <span class="copy-feedback">Link copied!</span>
-  </h3>
-  <div class="option-description"><html><head></head><body><p>The package to use for <code>sway</code>.</p>
-</body></html></div>
-  <dl class="option-details">
-    <dt>Type</dt><dd class="option-value"><code>package</code></dd>
-    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(171,178,191);">pkgs</span><span style="color:rgb(132,139,152);">.</span><span style="color:rgb(86,182,194);">sway</span></code></pre></body></html>
-</body></html></dd>
-  </dl>
-  <dl class="option-details option-sources">
-    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/sway" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/sway&gt;</a></code></dd>
-  </dl>
-</div>
-<div class="option" id="option-programs.tuigreet.enable">
-  <h3 class="option-name">
-    <a href="#option-programs.tuigreet.enable" class="option-anchor">programs.tuigreet.enable</a>
-    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
-    <span class="copy-feedback">Link copied!</span>
-  </h3>
-  <div class="option-description"><html><head></head><body><p>Whether to enable <a href="https://github.com/tuigreet/tuigreet">tuigreet</a>.</p>
-</body></html></div>
-  <dl class="option-details">
-    <dt>Type</dt><dd class="option-value"><code>boolean</code></dd>
-    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(209,154,102);">false</span></code></pre></body></html>
-</body></html></dd>
-  </dl>
-  <dl class="option-details option-sources">
-    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/tuigreet" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/tuigreet&gt;</a></code></dd>
-  </dl>
-</div>
-<div class="option" id="option-programs.tuigreet.package">
-  <h3 class="option-name">
-    <a href="#option-programs.tuigreet.package" class="option-anchor">programs.tuigreet.package</a>
-    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
-    <span class="copy-feedback">Link copied!</span>
-  </h3>
-  <div class="option-description"><html><head></head><body><p>The package to use for <code>tuigreet</code>.</p>
-</body></html></div>
-  <dl class="option-details">
-    <dt>Type</dt><dd class="option-value"><code>package</code></dd>
-    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(171,178,191);">pkgs</span><span style="color:rgb(132,139,152);">.</span><span style="color:rgb(86,182,194);">tuigreet</span></code></pre></body></html>
-</body></html></dd>
-  </dl>
-  <dl class="option-details option-sources">
-    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/tuigreet" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/tuigreet&gt;</a></code></dd>
-  </dl>
-</div>
-<div class="option" id="option-programs.tuigreet.debug">
-  <h3 class="option-name">
-    <a href="#option-programs.tuigreet.debug" class="option-anchor">programs.tuigreet.debug</a>
-    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
-    <span class="copy-feedback">Link copied!</span>
-  </h3>
-  <div class="option-description"><html><head></head><body><p>Whether to enable debug logging.</p>
-</body></html></div>
-  <dl class="option-details">
-    <dt>Type</dt><dd class="option-value"><code>boolean</code></dd>
-    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(209,154,102);">false</span></code></pre></body></html>
-</body></html></dd>
-  </dl>
-  <dl class="option-details option-sources">
-    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/tuigreet" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/tuigreet&gt;</a></code></dd>
-  </dl>
-</div>
-<div class="option" id="option-programs.tuigreet.extraArgs">
-  <h3 class="option-name">
-    <a href="#option-programs.tuigreet.extraArgs" class="option-anchor">programs.tuigreet.extraArgs</a>
-    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
-    <span class="copy-feedback">Link copied!</span>
-  </h3>
-  <div class="option-description"><html><head></head><body><p>Additional arguments to pass to <code>tuigreet</code>. See <a href="https://man.archlinux.org/man/tuigreet.1" class="manpage-reference">tuigreet(1)</a>
-for additional details.</p>
-</body></html></div>
-  <dl class="option-details">
-    <dt>Type</dt><dd class="option-value"><code>list of string</code></dd>
-    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(132,139,152);">[</span><br>&nbsp;&nbsp;<span style="color:rgb(152,195,121);">"</span><span style="color:rgb(152,195,121);">--time</span><span style="color:rgb(152,195,121);">"</span><br><span style="color:rgb(132,139,152);">]</span></code></pre></body></html>
-</body></html></dd>
-  </dl>
-  <dl class="option-details option-sources">
-    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/tuigreet" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/tuigreet&gt;</a></code></dd>
-  </dl>
-</div>
-<div class="option" id="option-programs.umbriel.enable">
-  <h3 class="option-name">
-    <a href="#option-programs.umbriel.enable" class="option-anchor">programs.umbriel.enable</a>
-    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
-    <span class="copy-feedback">Link copied!</span>
-  </h3>
-  <div class="option-description"><html><head></head><body><p>Whether to enable <a href="https://docs.noctalia.dev/umbriel/">umbriel</a>.</p>
-</body></html></div>
-  <dl class="option-details">
-    <dt>Type</dt><dd class="option-value"><code>boolean</code></dd>
-    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(209,154,102);">false</span></code></pre></body></html>
-</body></html></dd>
-  </dl>
-  <dl class="option-details option-sources">
-    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/umbriel" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/umbriel&gt;</a></code></dd>
-  </dl>
-</div>
-<div class="option" id="option-programs.umbriel.package">
-  <h3 class="option-name">
-    <a href="#option-programs.umbriel.package" class="option-anchor">programs.umbriel.package</a>
-    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
-    <span class="copy-feedback">Link copied!</span>
-  </h3>
-  <div class="option-description"><html><head></head><body><p>The package to use for <code>umbriel</code>.</p>
-</body></html></div>
-  <dl class="option-details">
-    <dt>Type</dt><dd class="option-value"><code>package</code></dd>
-    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(171,178,191);">pkgs</span><span style="color:rgb(132,139,152);">.</span><span style="color:rgb(86,182,194);">umbriel</span></code></pre></body></html>
-</body></html></dd>
-  </dl>
-  <dl class="option-details option-sources">
-    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/umbriel" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/umbriel&gt;</a></code></dd>
-  </dl>
-</div>
-<div class="option" id="option-programs.virtualbox.enable">
-  <h3 class="option-name">
-    <a href="#option-programs.virtualbox.enable" class="option-anchor">programs.virtualbox.enable</a>
-    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
-    <span class="copy-feedback">Link copied!</span>
-  </h3>
-  <div class="option-description"><html><head></head><body><p>Whether to enable <a href="https://www.virtualbox.org/">virtualbox</a>.</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>In order to pass USB devices from the host to guests, a user
-needs to be added to the <code>vboxusers</code> group.</p>
-</div>
-</body></html></div>
-  <dl class="option-details">
-    <dt>Type</dt><dd class="option-value"><code>boolean</code></dd>
-    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(209,154,102);">false</span></code></pre></body></html>
-</body></html></dd>
-  </dl>
-  <dl class="option-details option-sources">
-    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/virtualbox" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/virtualbox&gt;</a></code></dd>
-  </dl>
-</div>
-<div class="option" id="option-programs.virtualbox.package">
-  <h3 class="option-name">
-    <a href="#option-programs.virtualbox.package" class="option-anchor">programs.virtualbox.package</a>
-    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
-    <span class="copy-feedback">Link copied!</span>
-  </h3>
-  <div class="option-description"><html><head></head><body><p>The package to use for <code>virtualbox</code>.</p>
-</body></html></div>
-  <dl class="option-details">
-    <dt>Type</dt><dd class="option-value"><code>package</code></dd>
-    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(171,178,191);">pkgs</span><span style="color:rgb(132,139,152);">.</span><span style="color:rgb(86,182,194);">virtualbox</span></code></pre></body></html>
-</body></html></dd>
-  </dl>
-  <dl class="option-details option-sources">
-    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/virtualbox" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/virtualbox&gt;</a></code></dd>
-  </dl>
-</div>
-<div class="option" id="option-programs.vxwm.enable">
-  <h3 class="option-name">
-    <a href="#option-programs.vxwm.enable" class="option-anchor">programs.vxwm.enable</a>
-    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
-    <span class="copy-feedback">Link copied!</span>
-  </h3>
-  <div class="option-description"><html><head></head><body><p>Whether to enable <a href="https://codeberg.org/wh1tepearl/vxwm">vxwm</a>.</p>
-</body></html></div>
-  <dl class="option-details">
-    <dt>Type</dt><dd class="option-value"><code>boolean</code></dd>
-    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(209,154,102);">false</span></code></pre></body></html>
-</body></html></dd>
-  </dl>
-  <dl class="option-details option-sources">
-    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/vxwm" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/vxwm&gt;</a></code></dd>
-  </dl>
-</div>
-<div class="option" id="option-programs.vxwm.package">
-  <h3 class="option-name">
-    <a href="#option-programs.vxwm.package" class="option-anchor">programs.vxwm.package</a>
-    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
-    <span class="copy-feedback">Link copied!</span>
-  </h3>
-  <div class="option-description"><html><head></head><body><p>The package to use for <code>vxwm</code>.</p>
-</body></html></div>
-  <dl class="option-details">
-    <dt>Type</dt><dd class="option-value"><code>package</code></dd>
-    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(171,178,191);">pkgs</span><span style="color:rgb(132,139,152);">.</span><span style="color:rgb(86,182,194);">vxwm</span></code></pre></body></html>
-</body></html></dd>
-  </dl>
-  <dl class="option-details option-sources">
-    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/vxwm" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/vxwm&gt;</a></code></dd>
-  </dl>
-</div>
-<div class="option" id="option-programs.wireplumber.enable">
-  <h3 class="option-name">
-    <a href="#option-programs.wireplumber.enable" class="option-anchor">programs.wireplumber.enable</a>
-    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
-    <span class="copy-feedback">Link copied!</span>
-  </h3>
-  <div class="option-description"><html><head></head><body><p>Whether to enable <a href="https://pipewire.org">wireplumber</a>.</p>
-</body></html></div>
-  <dl class="option-details">
-    <dt>Type</dt><dd class="option-value"><code>boolean</code></dd>
-    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(209,154,102);">false</span></code></pre></body></html>
-</body></html></dd>
-  </dl>
-  <dl class="option-details option-sources">
-    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/wireplumber" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/wireplumber&gt;</a></code></dd>
-  </dl>
-</div>
-<div class="option" id="option-programs.wireplumber.package">
-  <h3 class="option-name">
-    <a href="#option-programs.wireplumber.package" class="option-anchor">programs.wireplumber.package</a>
-    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
-    <span class="copy-feedback">Link copied!</span>
-  </h3>
-  <div class="option-description"><html><head></head><body><p>The package to use for <code>wireplumber</code>.</p>
-</body></html></div>
-  <dl class="option-details">
-    <dt>Type</dt><dd class="option-value"><code>package</code></dd>
-    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(171,178,191);">pkgs</span><span style="color:rgb(132,139,152);">.</span><span style="color:rgb(86,182,194);">wireplumber</span></code></pre></body></html>
-</body></html></dd>
-  </dl>
-  <dl class="option-details option-sources">
-    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/wireplumber" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/wireplumber&gt;</a></code></dd>
-  </dl>
-</div>
-<div class="option" id="option-programs.wireplumber.settings">
-  <h3 class="option-name">
-    <a href="#option-programs.wireplumber.settings" class="option-anchor">programs.wireplumber.settings</a>
-    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
-    <span class="copy-feedback">Link copied!</span>
-  </h3>
-  <div class="option-description"><html><head></head><body><p><code>wireplumber</code> configuration. See <a href="https://pipewire.pages.freedesktop.org/wireplumber/daemon/configuration/conf_file.html">the configuration file</a>
-for additional details.</p>
-</body></html></div>
-  <dl class="option-details">
-    <dt>Type</dt><dd class="option-value"><code>JSON value</code></dd>
+    <dt>Type</dt><dd class="option-value"><code>attribute set of (submodule)</code></dd>
     <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(132,139,152);">{</span>&nbsp;<span style="color:rgb(132,139,152);">}</span></code></pre></body></html>
 </body></html></dd>
-    <dt>Example</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(132,139,152);">{</span><br>&nbsp;&nbsp;<span style="color:rgb(152,195,121);">"</span><span style="color:rgb(152,195,121);">context.properties</span><span style="color:rgb(152,195,121);">"</span>&nbsp;<span style="color:rgb(171,178,191);">=</span>&nbsp;<span style="color:rgb(132,139,152);">{</span><br>&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:rgb(152,195,121);">"</span><span style="color:rgb(152,195,121);">log.level</span><span style="color:rgb(152,195,121);">"</span>&nbsp;<span style="color:rgb(171,178,191);">=</span>&nbsp;<span style="color:rgb(152,195,121);">"</span><span style="color:rgb(152,195,121);">D</span><span style="color:rgb(152,195,121);">"</span><span style="color:rgb(132,139,152);">;</span><br>&nbsp;&nbsp;<span style="color:rgb(132,139,152);">}</span><span style="color:rgb(132,139,152);">;</span><br>&nbsp;&nbsp;<span style="color:rgb(152,195,121);">"</span><span style="color:rgb(152,195,121);">monitor.bluez.rules</span><span style="color:rgb(152,195,121);">"</span>&nbsp;<span style="color:rgb(171,178,191);">=</span>&nbsp;<span style="color:rgb(132,139,152);">[</span><br>&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:rgb(132,139,152);">{</span><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:rgb(86,182,194);">actions</span>&nbsp;<span style="color:rgb(171,178,191);">=</span>&nbsp;<span style="color:rgb(132,139,152);">{</span><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:rgb(86,182,194);">update-props</span>&nbsp;<span style="color:rgb(171,178,191);">=</span>&nbsp;<span style="color:rgb(132,139,152);">{</span><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:rgb(152,195,121);">"</span><span style="color:rgb(152,195,121);">bluez5.a2dp.ldac.quality</span><span style="color:rgb(152,195,121);">"</span>&nbsp;<span style="color:rgb(171,178,191);">=</span>&nbsp;<span style="color:rgb(152,195,121);">"</span><span style="color:rgb(152,195,121);">hq</span><span style="color:rgb(152,195,121);">"</span><span style="color:rgb(132,139,152);">;</span><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:rgb(132,139,152);">}</span><span style="color:rgb(132,139,152);">;</span><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:rgb(132,139,152);">}</span><span style="color:rgb(132,139,152);">;</span><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:rgb(86,182,194);">matches</span>&nbsp;<span style="color:rgb(171,178,191);">=</span>&nbsp;<span style="color:rgb(132,139,152);">[</span><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:rgb(132,139,152);">{</span><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:rgb(152,195,121);">"</span><span style="color:rgb(152,195,121);">device.name</span><span style="color:rgb(152,195,121);">"</span>&nbsp;<span style="color:rgb(171,178,191);">=</span>&nbsp;<span style="color:rgb(152,195,121);">"</span><span style="color:rgb(152,195,121);">~bluez_card.*</span><span style="color:rgb(152,195,121);">"</span><span style="color:rgb(132,139,152);">;</span><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:rgb(152,195,121);">"</span><span style="color:rgb(152,195,121);">device.product.id</span><span style="color:rgb(152,195,121);">"</span>&nbsp;<span style="color:rgb(171,178,191);">=</span>&nbsp;<span style="color:rgb(152,195,121);">"</span><span style="color:rgb(152,195,121);">0x0cd3</span><span style="color:rgb(152,195,121);">"</span><span style="color:rgb(132,139,152);">;</span><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:rgb(152,195,121);">"</span><span style="color:rgb(152,195,121);">device.vendor.id</span><span style="color:rgb(152,195,121);">"</span>&nbsp;<span style="color:rgb(171,178,191);">=</span>&nbsp;<span style="color:rgb(152,195,121);">"</span><span style="color:rgb(152,195,121);">usb:054c</span><span style="color:rgb(152,195,121);">"</span><span style="color:rgb(132,139,152);">;</span><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:rgb(132,139,152);">}</span><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:rgb(132,139,152);">]</span><span style="color:rgb(132,139,152);">;</span><br>&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:rgb(132,139,152);">}</span><br>&nbsp;&nbsp;<span style="color:rgb(132,139,152);">]</span><span style="color:rgb(132,139,152);">;</span><br><span style="color:rgb(132,139,152);">}</span></code></pre></body></html>
-</body></html></dd>
   </dl>
   <dl class="option-details option-sources">
-    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/wireplumber" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/wireplumber&gt;</a></code></dd>
+    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/snooze" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/snooze&gt;</a></code></dd>
   </dl>
 </div>
-<div class="option" id="option-programs.xinit.enable">
+<div class="option" id="option-programs.snooze.tasks._name_.enable">
   <h3 class="option-name">
-    <a href="#option-programs.xinit.enable" class="option-anchor">programs.xinit.enable</a>
+    <a href="#option-programs.snooze.tasks._name_.enable" class="option-anchor">programs.snooze.tasks.&lt;name&gt;.enable</a>
     <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
     <span class="copy-feedback">Link copied!</span>
   </h3>
-  <div class="option-description"><html><head></head><body><p>Whether to enable <a href="https://gitlab.freedesktop.org/xorg/app/xinit">xinit</a>.</p>
+  <div class="option-description"><html><head></head><body><p>Whether to enable this task.</p>
 </body></html></div>
   <dl class="option-details">
     <dt>Type</dt><dd class="option-value"><code>boolean</code></dd>
-    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(209,154,102);">false</span></code></pre></body></html>
+    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(209,154,102);">true</span></code></pre></body></html>
 </body></html></dd>
   </dl>
   <dl class="option-details option-sources">
-    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/xinit" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/xinit&gt;</a></code></dd>
+    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/snooze" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/snooze&gt;</a></code></dd>
   </dl>
 </div>
-<div class="option" id="option-programs.xinit.package">
+<div class="option" id="option-programs.snooze.tasks._name_.command">
   <h3 class="option-name">
-    <a href="#option-programs.xinit.package" class="option-anchor">programs.xinit.package</a>
+    <a href="#option-programs.snooze.tasks._name_.command" class="option-anchor">programs.snooze.tasks.&lt;name&gt;.command</a>
     <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
     <span class="copy-feedback">Link copied!</span>
   </h3>
-  <div class="option-description"><html><head></head><body><p>The package to use for <code>xinit</code>.</p>
+  <div class="option-description"><html><head></head><body><p>The command to run at the scheduled time.</p>
 </body></html></div>
   <dl class="option-details">
-    <dt>Type</dt><dd class="option-value"><code>package</code></dd>
-    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(171,178,191);">pkgs</span><span style="color:rgb(132,139,152);">.</span><span style="color:rgb(86,182,194);">xinit</span></code></pre></body></html>
-</body></html></dd>
+    <dt>Type</dt><dd class="option-value"><code>main program, path or command</code></dd>
   </dl>
   <dl class="option-details option-sources">
-    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/xinit" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/xinit&gt;</a></code></dd>
-  </dl>
-</div>
-<div class="option" id="option-programs.xorg.enable">
-  <h3 class="option-name">
-    <a href="#option-programs.xorg.enable" class="option-anchor">programs.xorg.enable</a>
-    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
-    <span class="copy-feedback">Link copied!</span>
-  </h3>
-  <div class="option-description"><html><head></head><body><p>Whether to enable <a href="https://x.org/wiki">xorg</a>.</p>
-</body></html></div>
-  <dl class="option-details">
-    <dt>Type</dt><dd class="option-value"><code>boolean</code></dd>
-    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(209,154,102);">false</span></code></pre></body></html>
-</body></html></dd>
-  </dl>
-  <dl class="option-details option-sources">
-    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/xorg" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/xorg&gt;</a></code></dd>
-  </dl>
-</div>
-<div class="option" id="option-programs.xorg.package">
-  <h3 class="option-name">
-    <a href="#option-programs.xorg.package" class="option-anchor">programs.xorg.package</a>
-    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
-    <span class="copy-feedback">Link copied!</span>
-  </h3>
-  <div class="option-description"><html><head></head><body><p>The package to use for <code>xorg</code>.</p>
-</body></html></div>
-  <dl class="option-details">
-    <dt>Type</dt><dd class="option-value"><code>package</code></dd>
-    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(171,178,191);">pkgs</span><span style="color:rgb(132,139,152);">.</span><span style="color:rgb(86,182,194);">xorg-server</span></code></pre></body></html>
-</body></html></dd>
-  </dl>
-  <dl class="option-details option-sources">
-    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/xorg" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/xorg&gt;</a></code></dd>
-  </dl>
-</div>
-<div class="option" id="option-programs.xorg.modules">
-  <h3 class="option-name">
-    <a href="#option-programs.xorg.modules" class="option-anchor">programs.xorg.modules</a>
-    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
-    <span class="copy-feedback">Link copied!</span>
-  </h3>
-  <div class="option-description"><html><head></head><body><p>Packages added to the X server's module search path (ModulePath).</p>
-<p>The default driver, <code>modesetting</code>, is built into the server and covers
-practically all modern GPUs via KMS, so this is usually left empty.
-Add an <code>xf86-video-*</code> package only for hardware needing a specific
-legacy driver; the server auto-loads it during automatic
-configuration. Card-specific drivers that need explicit configuration
-(e.g. nvidia) are wired up by their own modules.</p>
-</body></html></div>
-  <dl class="option-details">
-    <dt>Type</dt><dd class="option-value"><code>list of absolute path</code></dd>
-    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(132,139,152);">[</span>&nbsp;<span style="color:rgb(132,139,152);">]</span></code></pre></body></html>
-</body></html></dd>
-    <dt>Example</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(132,139,152);">[</span>&nbsp;<span style="color:rgb(171,178,191);">pkgs</span><span style="color:rgb(132,139,152);">.</span><span style="color:rgb(86,182,194);">xf86-video-amdgpu</span>&nbsp;<span style="color:rgb(171,178,191);">pkgs</span><span style="color:rgb(132,139,152);">.</span><span style="color:rgb(86,182,194);">xf86_input_wacom</span>&nbsp;<span style="color:rgb(132,139,152);">]</span></code></pre></body></html>
-</body></html></dd>
-  </dl>
-  <dl class="option-details option-sources">
-    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/xorg" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/xorg&gt;</a></code></dd>
-  </dl>
-</div>
-<div class="option" id="option-programs.xorg.xkb.dir">
-  <h3 class="option-name">
-    <a href="#option-programs.xorg.xkb.dir" class="option-anchor">programs.xorg.xkb.dir</a>
-    <button type="button" class="copy-link" aria-label="Copy link to this option" title="Copy link to this option"></button>
-    <span class="copy-feedback">Link copied!</span>
-  </h3>
-  <div class="option-description"><html><head></head><body><p>Path used for -xkbdir xserver parameter.</p>
-</body></html></div>
-  <dl class="option-details">
-    <dt>Type</dt><dd class="option-value"><code>absolute path</code></dd>
-    <dt>Default</dt><dd class="option-value"><html><head></head><body><html><head></head><body><pre class="highlight"><code class="language-nix"><span style="color:rgb(152,195,121);">"</span><span style="color:rgb(232,102,113);">${</span><span style="color:rgb(171,178,191);">pkgs</span><span style="color:rgb(132,139,152);">.</span><span style="color:rgb(86,182,194);">xkeyboard_config</span><span style="color:rgb(232,102,113);">}</span><span style="color:rgb(152,195,121);">/etc/X11/xkb</span><span style="color:rgb(152,195,121);">"</span></code></pre></body></html>
-</body></html></dd>
-  </dl>
-  <dl class="option-details option-sources">
-    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/xorg" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/xorg&gt;</a></code></dd>
+    <dt>Declared in</dt><dd class="option-value"><code><a href="https://github.com/finix-community/finix/blob/main/modules/programs/snooze" target="_blank" rel="noopener noreferrer">&lt;finix/modules/programs/snooze&gt;</a></code></dd>
   </dl>
 </div>
